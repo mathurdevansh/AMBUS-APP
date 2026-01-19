@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMBU+ - Ambulance Booking App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>AMBU+</h1>
+        <p>Your Quick Ambulance Booking Solution in Sawai Madhopur</p>
+        <div id="auth-section">
+            <button id="register-btn">Register</button>
+            <button id="login-btn">Login</button>
+            <button id="logout-btn" style="display: none;">Logout</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="booking" style="display: none;">
+            <h2>Book an Ambulance</h2>
+            <form id="booking-form">
+                <label for="patient-name">Patient Name:</label>
+                <input type="text" id="patient-name" required>
+
+                <label for="contact">Contact Number:</label>
+                <input type="tel" id="contact" required>
+
+                <label for="hospital">Select Hospital:</label>
+                <select id="hospital" required>
+                    <option value="">Choose...</option>
+                    <option value="Sawai Madhopur Government Hospital">Sawai Madhopur Government Hospital</option>
+                    <option value="Rukmani Birla Hospital">Rukmani Birla Hospital</option>
+                    <option value="City Hospital and Research Centre">City Hospital and Research Centre</option>
+                    <option value="Sawai Madhopur District Hospital">Sawai Madhopur District Hospital</option>
+                    <option value="Shri Ram Hospital">Shri Ram Hospital</option>
+                </select>
+
+                <label for="emergency">Emergency Details:</label>
+                <textarea id="emergency" placeholder="Describe the emergency..."></textarea>
+
+                <button type="submit">Book Ambulance</button>
+            </form>
+        </section>
+
+        <section id="chatbot">
+            <h2>Chatbot Assistant</h2>
+            <div id="chat-window">
+                <div id="messages"></div>
+                <input type="text" id="chat-input" placeholder="Ask me anything...">
+                <button id="send-chat">Send</button>
+            </div>
+        </section>
+
+        <section id="voice-assistant">
+            <h2>Voice Assistant</h2>
+            <button id="voice-btn">Speak to Book</button>
+            <p id="voice-output"></p>
+        </section>
+
+        <section id="map">
+            <h2>Location: Sawai Madhopur</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3626.123456789012!2d76.365!3d26.022!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db0b9b9b9b9b9%3A0x123456789abcdef!2sSawai%20Madhopur%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>Helpline: <a href="tel:7976516822">7976516822</a> | Email: <a href="mailto:devanshmathur78@gmail.com">devanshmathur78@gmail.com</a></p>
+        <p>&copy; 2023 AMBU+. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
